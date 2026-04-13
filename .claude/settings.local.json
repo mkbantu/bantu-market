@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node generate_tech_report.js)",
+      "Bash(start \"\" \"C:/Users/Mkbantu/Bantu Market/Bantu_Market_Tech_Stack.pdf\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --use-npm)",
+      "Read(//c/Users/Mkbantu/**)",
+      "Bash(npx create-next-app@latest bantu-market-temp --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --use-npm)",
+      "Bash(npm install:*)",
+      "Bash(cp -r \"C:/Users/Mkbantu/bantu-market-temp/app\" \"C:/Users/Mkbantu/Bantu Market/\")",
+      "Bash(cp -r \"C:/Users/Mkbantu/bantu-market-temp/public\" \"C:/Users/Mkbantu/Bantu Market/\")",
+      "Bash(cp \"C:/Users/Mkbantu/bantu-market-temp/next.config.ts\" \"C:/Users/Mkbantu/Bantu Market/\")",
+      "Bash(cp \"C:/Users/Mkbantu/bantu-market-temp/tsconfig.json\" \"C:/Users/Mkbantu/Bantu Market/\")",
+      "Bash(cp \"C:/Users/Mkbantu/bantu-market-temp/postcss.config.mjs\" \"C:/Users/Mkbantu/Bantu Market/\")",
+      "Bash(npx shadcn@latest init -d)"
+    ]
+  }
+}
