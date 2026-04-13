@@ -8,6 +8,13 @@ const isPublicRoute = createRouteMatcher([
   '/api/webhook(.*)',
 ])
 
+const isProtectedRoute = createRouteMatcher([
+  '/dashboard(.*)',
+  '/seller(.*)',
+  '/admin(.*)',
+  '/super-admin(.*)',
+])
+
 export default clerkMiddleware(async (auth, req) => {
   if (!isPublicRoute(req)) {
     await auth.protect()

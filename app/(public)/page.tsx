@@ -31,7 +31,7 @@ export default function LandingPage() {
               </Button>
             </Link>
             <Link href="/sign-up">
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 w-full sm:w-auto">
+              <Button size="lg" className="border-2 border-white text-white bg-transparent hover:bg-white/10 w-full sm:w-auto">
                 Register as Seller
               </Button>
             </Link>

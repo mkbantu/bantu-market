@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { SignInButton, SignUpButton, UserButton, useUser } from '@clerk/nextjs'
+import { UserButton, useUser } from '@clerk/nextjs'
 import { Button } from '@/components/ui/button'
 import { ShoppingBag } from 'lucide-react'
 
@@ -33,14 +33,14 @@ export default function Navbar() {
             <UserButton afterSignOutUrl="/" />
           ) : (
             <>
-              <SignInButton mode="modal">
+              <Link href="/sign-in">
                 <Button variant="ghost" size="sm">Sign in</Button>
-              </SignInButton>
-              <SignUpButton mode="modal">
+              </Link>
+              <Link href="/sign-up">
                 <Button size="sm" className="bg-[#16213e] hover:bg-[#0f3460] text-white">
                   Get started
                 </Button>
-              </SignUpButton>
+              </Link>
             </>
           )}
         </div>

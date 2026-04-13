@@ -38,3 +38,6 @@ Thumbs.db
 
 # Uploads (store in Cloudinary, not git)
 /public/uploads/
+
+# clerk configuration (can include secrets)
+/.clerk/
